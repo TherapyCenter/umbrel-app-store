@@ -4,7 +4,7 @@ name: OpenWerkstatt
 tagline: Invoicing, cash register and e-invoices for auto repair shops
 icon: https://raw.githubusercontent.com/TherapyCenter/OpenWerkstatt/main/public/img/icon.svg
 category: finance
-version: "2.1.0"
+version: "3.0.0"
 port: 3700
 description: >-
   OpenWerkstatt is a complete business application for auto repair shops and small businesses:
@@ -44,8 +44,19 @@ gallery:
   - https://raw.githubusercontent.com/TherapyCenter/OpenWerkstatt/main/docs/screenshots/2-receipt.png
   - https://raw.githubusercontent.com/TherapyCenter/OpenWerkstatt/main/docs/screenshots/3-qr-bill.png
 releaseNotes: >-
-  First release of OpenWerkstatt in this store: invoicing, cash register and e-invoices for auto repair shops,
-  fully open source and free (GNU AGPL 3.0).
+  New user interface with 6 designs, light and dark mode, 10 colours and 7 symbol sets, selectable per workstation
+  under "Settings → Appearance". It can also be used on phones and tablets.
+
+
+  The German KBA vehicle data (HSN/TSN) can be updated from the PDF directories of the Kraftfahrt-Bundesamt
+  under "OpenWerkstatt → Data import".
+
+
+  Fixes: no more duplicates after a double click, cent differences between receipts, invoices and cancellations,
+  posting of cash discounts and invoices without tax, GoBD export and more.
+
+
+  Please back up your data before updating. Your data is kept.
 dependencies: []
 path: ""
 defaultUsername: ""

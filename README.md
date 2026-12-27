@@ -43,15 +43,11 @@ The screenshots come from the OpenWerkstatt repository (`docs/screenshots/`), th
 
 ---
 
-## Deutsch
+## English
 
-Community-App-Store für umbrelOS mit **[OpenWerkstatt](https://github.com/TherapyCenter/OpenWerkstatt)** – Rechnungen,
-Kasse und E-Rechnung für Kfz-Werkstätten. OpenWerkstatt ist Open Source (GNU AGPL 3.0), alle Funktionen sind kostenlos.
+Community App Store for umbrelOS featuring **[OpenWerkstatt](https://github.com/TherapyCenter/OpenWerkstatt)**—invoicing, point of sale, and e-invoicing for automotive repair shops. OpenWerkstatt is open source (GNU AGPL 3.0), and all features are free.
 
-**Installieren:** Im App Store über **⋯ → Community App Stores** die Adresse
-`https://github.com/TherapyCenter/umbrel-app-store` hinzufügen, den Store *TherapyCenter* öffnen und OpenWerkstatt
-installieren. OpenWerkstatt läuft danach unter `http://umbrel.local:3700`. Die Daten bleiben auf Ihrem Umbrel im
-Datenordner der App; sichern Sie sie zusätzlich in OpenWerkstatt unter *OpenWerkstatt → Daten sichern*.
+**Install:** In the App Store, go to **⋯ → Community App Stores** and add  
+`https://github.com/TherapyCenter/umbrel-app-store`. Open the *TherapyCenter* store and install OpenWerkstatt. It will then be available at `http://umbrel.local:3700`. Your data stays on your Umbrel in the app’s data folder; also back it up in OpenWerkstatt via *OpenWerkstatt → Back up data*.
 
-**Updates:** umbrelOS bietet ein Update an, sobald eine neue OpenWerkstatt-Version in diesem Store steht. Der
-Update-Hinweis in OpenWerkstatt selbst ist auf Umbrel abgeschaltet.
+**Updates:** umbrelOS will offer an update when a new version of OpenWerkstatt is available in this store. OpenWerkstatt’s own update notification is disabled on Umbrel.

@@ -8,7 +8,7 @@ services:
       APP_PORT: 3700
 
   web:
-    image: ghcr.io/therapycenter/openwerkstatt:3.0.0@sha256:6928954282d4c34f227901d042320d457787830b3b2e80159a75c4658d6e9987
+    image: ghcr.io/therapycenter/openwerkstatt:3.0.1@sha256:896e8d58c075903caf60712b8aa862b73861cd34cace16ce796ac846f327f86a
     user: "1000:1000"
     init: true
     restart: on-failure

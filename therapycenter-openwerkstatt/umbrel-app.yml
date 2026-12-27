@@ -4,7 +4,7 @@ name: OpenWerkstatt
 tagline: Invoicing, cash register and e-invoices for auto repair shops
 icon: https://raw.githubusercontent.com/TherapyCenter/OpenWerkstatt/main/public/img/icon.svg
 category: finance
-version: "3.0.0"
+version: "3.0.1"
 port: 3700
 description: >-
   OpenWerkstatt is a complete business application for auto repair shops and small businesses:
@@ -44,16 +44,15 @@ gallery:
   - https://raw.githubusercontent.com/TherapyCenter/OpenWerkstatt/main/docs/screenshots/2-receipt.png
   - https://raw.githubusercontent.com/TherapyCenter/OpenWerkstatt/main/docs/screenshots/3-qr-bill.png
 releaseNotes: >-
-  New user interface with 6 designs, light and dark mode, 10 colours and 7 symbol sets, selectable per workstation
-  under "Settings → Appearance". It can also be used on phones and tablets.
+  Fixes user permissions for finance data: the server now checks them itself for open items, dunning, cash book, exports,
+  PDFs, e-invoices, email and backups. Before, some of this data was only hidden in the menu.
 
 
-  The German KBA vehicle data (HSN/TSN) can be updated from the PDF directories of the Kraftfahrt-Bundesamt
-  under "OpenWerkstatt → Data import".
+  New installations have the full list of permissions, and the cash register and purchasing can be denied per user.
+  Menus hide what a user may not use.
 
 
-  Fixes: no more duplicates after a double click, cent differences between receipts, invoices and cancellations,
-  posting of cash discounts and invoices without tax, GoBD export and more.
+  If several people log in with their own user, please check the permissions after updating.
 
 
   Please back up your data before updating. Your data is kept.
